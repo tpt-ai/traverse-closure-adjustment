@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Traverse Closure Adjustment – Free Demo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Traverse Closure Adjustment <span class="tag">FREE DEMO</span></h1>
+  <a class="buy" id="buyTop" href="#" target="_blank" rel="noopener">Buy the full version</a>
+</header>
+
+<main>
+  <section class="left">
+    <h2>Closed traverse <small>azimuth clockwise from north, distance in any unit</small></h2>
+    <div id="legs"></div>
+    <div class="row">
+      <button id="addLeg" class="ghost">Add leg</button>
+      <span class="hint" id="legCap"></span>
+    </div>
+
+    <h2>Start point</h2>
+    <div class="calc">
+      <label>Northing (start)<input id="n0" type="number" step="any"></label>
+      <label>Easting (start)<input id="e0" type="number" step="any"></label>
+    </div>
+
+    <div class="row">
+      <button id="sample" class="ghost">Load sample</button>
+      <button id="clear" class="ghost">Clear</button>
+    </div>
+    <div class="row">
+      <button class="locked" data-feature="Transit rule">🔒 Transit rule</button>
+      <button class="locked" data-feature="Area of the traverse">🔒 Area</button>
+      <button class="locked" data-feature="Export and saved surveys">🔒 Export report</button>
+    </div>
+    <div id="error" class="error" hidden></div>
+
+    <div class="disc">Estimates only. This adjusts a closed loop by the Bowditch (compass) rule, which spreads the misclosure by leg length. Check against your own survey rules, instrument checks and the closure standard for your job. Not a survey, boundary or legal description.</div>
+  </section>
+
+  <section class="right">
+    <h2>Closure</h2>
+    <div class="kpi" id="kpi"></div>
+    <div id="chart"></div>
+    <p class="hint">Unadjusted traverse against the Bowditch-adjusted traverse.</p>
+    <div id="table"></div>
+  </section>
+</main>
+
+<div class="modal" id="modal" hidden>
+  <div class="box">
+    <h3 id="mTitle"></h3>
+    <p id="mText"></p>
+    <a class="buy" id="buyModal" href="#" target="_blank" rel="noopener">Buy the full version</a>
+    <button id="mClose" class="ghost">Keep using the demo</button>
+  </div>
+</div>
+
+<footer>Free demo: closed traverse, misclosure and Bowditch adjustment for up to six legs. Transit rule, area, export and saved surveys are in the full version. Everything runs in your browser; nothing is uploaded.</footer>
+<script src="chart.js"></script>
+<script src="core.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
