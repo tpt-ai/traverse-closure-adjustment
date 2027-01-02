@@ -2,7 +2,7 @@
 
 A free browser demo for checking and adjusting one closed traverse. Enter the azimuth and distance of each leg, and get the misclosure, the closure ratio and the Bowditch correction for every leg, with the adjusted station coordinates.
 
-**[Try the free demo](https://tpt-ai.github.io/traverse-closure-adjustment/)**
+**[Buy the full version](https://tpt12.gumroad.com/l/traverse-closure-adjustment)** | **[Try the free demo](https://tpt-ai.github.io/traverse-closure-adjustment/)**
 
 ## Screenshots
 
@@ -38,9 +38,9 @@ A free browser demo for checking and adjusting one closed traverse. Enter the az
 - Loops of any length
 - CSV export, print-to-PDF and saved surveys in your browser
 
-## Get the full version
+## Buy the full version
 
-**Full version coming soon on Gumroad.** <!-- UPDATE WHEN LISTED: replace this line with [Buy the full version](URL) using the listing's real URL; the expected slug is the repo name. Not live as of 2027-01-01. -->
+**[Buy the full version on Gumroad](https://tpt12.gumroad.com/l/traverse-closure-adjustment)**
 
 ## Formulas and assumptions
 

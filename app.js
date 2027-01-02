@@ -1,5 +1,5 @@
 (function () {
-  var BUY_URL = "https://tpt12.gumroad.com/l/traverse-closure-adjustment"; // placeholder: check the listing exists before publishing
+  var BUY_URL = "https://tpt12.gumroad.com/l/traverse-closure-adjustment";
   var MAX_LEGS = 6;
   var $ = function (id) { return document.getElementById(id); };
   ["buyTop", "buyModal"].forEach(function (id) { $(id).href = BUY_URL; });
